@@ -24,6 +24,10 @@ Copy `prompt-architect/` into your skills directory. The skill auto-triggers whe
 
 Paste the instructions block from `prompt-architect-standalone.md` into your tool's **custom instructions**, **system prompt**, or **project instructions**. Optionally upload `references/techniques.md` as a knowledge file for full technique depth.
 
+### Skill upload - Claude
+
+Upload `prompt-architect.zip` to Claude customizations skills. It contains the full skill packaged for direct use.
+
 ## License
 
 MIT
